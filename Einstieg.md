@@ -3,9 +3,8 @@
 * "ja" das ist alles irgendwo nachzulesen, aber alles an EINER Stellen zu haben wäre echt super
 
 # Welche Programme benötige ich anfangs?
-* FoundryVTT Software https://foundryvtt.com/ 
-* oder Node.js Server mit der Foundry Installation  https://nodejs.org/en/ https://foundryvtt.com/kb/ (siehe config guides)
-* einen JS Editor (@alle >> gerne hier mal zwei drei Vorschläge reinschreiben)
+* FoundryVTT Software oder Node.js
+* einen JS Editor (>> hier mal zwei drei Vorschläge reinschreiben)
 
 # Wie sieht das Grundgerüst eines neues Systems aus?
 * hier ein Link auf ein Bsp? (zip mit den wichtigsten Dateien?)
