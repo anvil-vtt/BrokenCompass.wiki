@@ -8,7 +8,7 @@
 * einen JS Editor (@alle >> gerne hier mal zwei drei Vorschläge reinschreiben)
 
 # Wie sieht das Grundgerüst eines neues Systems aus?
-* >> hier ein Link auf ein Bsp? (zip mit den wichtigsten Dateien?)
+* hier ein Link auf ein Bsp? (zip mit den wichtigsten Dateien?)
 
 # Wie arbeite ich mit anderen zusammen?
-* >> ich fände es schön, wenn z.B. alle wichtigen git befehle einfach mal hier gesammelt wären
+* ich fände es schön, wenn z.B. alle wichtigen git befehle einfach mal hier gesammelt wären
